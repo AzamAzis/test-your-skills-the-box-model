@@ -1,0 +1,11 @@
+body {
+  font: 1.2em/1.5 sans-serif;
+}
+
+/*  update the CSS to cause the size of the margin, padding, and border to be respected by the other lines, while still keeping the element inline. */
+.box span {
+  border: 5px solid black;
+  padding: 1em;
+  display: inline-block;
+  background-color: lightpink;
+}
